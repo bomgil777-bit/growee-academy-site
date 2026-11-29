@@ -1,0 +1,41 @@
+# 그로위 아카데미 (GROWEE Academy)
+
+> 그로위 아카데미는 부산에 본사를 둔 기업 맞춤형 AI·AX 전환 교육 기관입니다. 강사가 전국의 고객사로 직접 방문해, 부서의 실제 문서·데이터·업무 흐름을 실습 과제로 삼아 가르칩니다. 초급 3개, 중급 3개, 고급 2개 과정과 마케팅·영업, 기획·인사·총무, 개발·IT, 디자인·콘텐츠 직무별 과정이 있으며, 교육 전후 업무 소요시간과 산출물 수준을 비교한 성과 리포트를 제공합니다.
+
+- 슬로건: AI는 마인드셋이다. 생각의 한계를 넘어, 일의 가능성을 넓힙니다.
+- 대상: 기업·기관·팀 맞춤형 AI 교육
+- 운영사: ㈜써머트리 (2016년 설립, 대표 김선영, 사업자등록번호 529-86-00470)
+- 주소: 부산광역시 동래구 사직북로28번길 172, 2층
+- 교육 방식: 고객사 방문 교육, 전국 어디든 방문 (온라인 교육은 준비 중)
+- 커리큘럼: 모든 과정은 맞춤형이며, 요청 시 회사의 인원·직무·업무에 맞춘 커리큘럼을 바로 작성
+- 비용·정부 바우처: 추후 공개 예정, 현재는 상담 시 안내
+- 다루는 도구: ChatGPT, Claude(Cowork·Claude Code), Codex, Midjourney, 엑셀·구글 스프레드시트 AI 플러그인, 노코드 AI 에이전트 도구
+- 교육·컨설팅 진행 기관: 경북테크노파크, 보쉬렉스로스 등
+- 문의: 051-638-0777 · loveluvsj@summertree.kr · https://groweeacademy.kr/contact/
+
+## 소개
+
+- [회사 소개](https://groweeacademy.kr/about/): 그로위 아카데미와 김선영 대표(AI·AX 컨설턴트)의 경력, 회사 정보
+- [도입 절차](https://groweeacademy.kr/process/): 상담 → 과정 설계 → 방문 교육 → 성과 리포트의 4단계
+
+## 단계별 과정
+
+- [교육과정 전체](https://groweeacademy.kr/courses/): 초급·중급·고급 로드맵과 직무별 과정 한눈에 보기
+- [초급: ChatGPT 직원 교육](https://groweeacademy.kr/courses/beginner/): AI 리터러시와 업무 흐름 세분화, ChatGPT Work 기반 AI 업무 비서, 기본 프롬프트 작성과 아이디어 발상
+- [중급: AI 업무 자동화 교육](https://groweeacademy.kr/courses/intermediate/): Claude Cowork 업무 자동화와 텍스트 데이터 분석, 고객 대응·기획서·제안서 심화, 엑셀·구글 스프레드시트 AI 플러그인 데이터 처리
+- [고급: AI 에이전트 교육](https://groweeacademy.kr/courses/advanced/): 코딩 없이 만드는 업무 자동화 AI 에이전트, 사내 맞춤형 챗봇 구축과 데이터 연동, 전사 자동화 시스템 기획
+
+## 직무별 과정
+
+- [마케팅·영업](https://groweeacademy.kr/courses/marketing-sales/): 고객 맞춤 카피라이팅, 트렌드 분석, 콜드메일 자동화
+- [기획·인사·총무](https://groweeacademy.kr/courses/planning-hr/): 보고서 초안, 회의록 요약 자동화, 사내 규정 챗봇
+- [개발·IT](https://groweeacademy.kr/courses/dev-it/): Claude Code·Codex로 높이는 개발 생산성
+- [디자인·콘텐츠](https://groweeacademy.kr/courses/design-content/): ChatGPT·Midjourney로 상업용 콘텐츠 이미지 제작
+
+## 자주 묻는 질문
+
+- [FAQ](https://groweeacademy.kr/faq/): 교육 방식, 과정, 방문 지역, 교육 시간과 인원, 회사 자료 보안(민감 정보는 가린 사본이나 샘플 데이터로 실습, 필요 시 NDA), 비용과 신청 방법
+
+## 문의
+
+- [교육 상담 신청](https://groweeacademy.kr/contact/): 인원·직무·가장 시간이 많이 드는 업무를 남기면 맞춤 커리큘럼과 상담 일정을 안내
